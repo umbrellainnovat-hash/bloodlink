@@ -1,4 +1,4 @@
-:HL["/bloodlink/_next/static/chunks/2krcwmbehi10a.css","style"]
+:HL["/bloodlink/_next/static/chunks/3ujt9clhzg2-b.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"voice-bmt","h":96,"c":"$Q2"}]]
-0:{"b":"vzlt8QwcFhgUzxTsKUTLa","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"_VNh1BeMsgW5oSpHqdqSP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
